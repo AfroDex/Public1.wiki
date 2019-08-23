@@ -8,9 +8,9 @@ Project owners for the very first time also get the liberty to list their ERC-20
 ***
 ### **How to Start Trading**
 
-Use the Deposit form (upper left) to deposit your funds (ETH and tokens) on the exchange. Do not send your tokens directly to the smart contract, or they will be lost and unrecoverable. AfroDex cannot help you with funds incorrectly moved to the Trading smart contract.
+Trading starts with making a deposit, Use the Deposit form (upper right) on the **My Balance** tab to deposit your funds (ETH and tokens) on the exchange. Do not send your tokens directly to the smart contract, or they will be lost and unrecoverable. AfroDex cannot help you with funds incorrectly moved to the Trading smart contract. Once your funds are in, you can start trading. 
 
-READ OUR [FAQ](https://github.com/AfroDex/Public1/wiki/Exchange-FAQ) for more details.
+For More  information, READ OUR [FAQ](https://github.com/AfroDex/Public1/wiki/Exchange-FAQ)
 
 ***
 ### AfroDex Disclaimer
