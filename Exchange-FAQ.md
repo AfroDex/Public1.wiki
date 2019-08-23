@@ -1,0 +1,130 @@
+### What is AfroDex?
+AfroDex is a decentralized exchange running on the Ethereum blockchain built with ❤️ from Africa.
+
+![AfroDex Demo UX/UI](https://drive.google.com/file/d/10SgrA3OV6oDfwEqfS_0JKstAyzrYV2Hg/view?usp=drivesdk)
+
+***
+
+### What is a decentralized exchange?
+A decentralization exchange is software which operates without a central authority or central servers. Decentralized exchanges allow for P2P trading with no third parties involved.
+
+***
+
+### Can I trust this exchange?
+No need to trust us! AfroDex is a smart contract running on the Ethereum blockchain. Even if something were to happen to this website you could still retrieve all your funds directly from the contract.
+
+***
+
+### How do I create an account?
+There is no sign up process required for AfroDex. If you have an Ethereum wallet you have an account. You can use Metamask, ledger, your private key etc to trade
+
+***
+
+### How about my privacy? Do you collect customer information?
+AfroDex is a decentralized exchange running on the Ethereum blockchain. All transactions are public, but no personal information is ever collected. However anyone who has information about your wallet can see your transactions on Ethereum public blockchain
+
+You can find more about our privacy by clicking the **Privacy** button at the bottom right of the exchange
+
+***
+
+### How do I deposit?
+Once your wallet is imported, the balances of your wallet as well as your balance on AfroDex will show in the **My Balance** tab on the top right hand corner. Type the amount you would like to deposit and click the blue **Deposit** button. You will be promoted to sign the transaction. After the transaction confirms it will show in your AfroDex account.
+
+***
+### How do I withdraw?
+In the **My Balance** tab on the top right hand corner, click **Withdraw** tab, and type the amount you would like to withdraw and click the blue **Withdraw** button. You will be promoted to sign the transaction. After the transaction confirms it will show in your Ethereum wallet.
+
+***
+### How do I cancel an order?
+To cancel an order, go to the **My Trades** tab on the middle right, click the **Orders** tab. The transactions section at the bottom will show your open orders. Click on the order you want to cancel, click cancel and sign the transaction.
+
+***
+
+### What fees does AfroDex charge?
+AfroDex charges a 0.2% taker fee. There is Zero maker fee. There are no other platform fees. Other functions such as depositing, withdrawing, and canceling order required gas to be paid to the Ethereum network. 
+Listing of new tokens is also free.
+
+AfroDex also offers users the ability to pay a one time flat fee amount thereby whitelisting a particular wallet address for life, this excludes the address from paying the platform fee forever. 
+
+The amount of this one time fee increases $10 weekly, and will reach a max of $520 in one (1) year of operations. 
+
+Week 1 - $10
+
+Week 2 - $20
+
+Week 3 - $30
+
+Week 4 - $40
+
+Week 5 - $50
+
+Week 6 - $60
+
+Week 7 - $70
+
+Week 8 - $80
+
+Week 9 - $90
+
+Week 10 - $100
+
+This Continues till the 52nd week (1year) which will be - $520
+
+To whitelist an address, go to our exchange, click  for whitelist address, choose which currency you wish to pay with, Fill out the rest of the form and make payment. That’s it!
+
+You can check if an address is whitelisted by clicking the whitelist checker button (please allow up to 24 hours for addresses to reflect on the whitelist checker)
+
+Whitelisted wallets are regarded as VIP trading accounts... These accounts do not pay any trading fee and they get rewards in ETH for every fee paid subsequently every week plus double portion of airdrop.
+
+***
+### Where do all fees collected from trading and whitelist fees go?
+
+Every week, All fees received are converted to ETH and distributed as follows:
+
+10% goes to AfroDex Foundation for charity purposes.
+
+20% locked as AfroDex reserve development fund.
+
+10% goes towards office administration
+
+10% goes to partnerships & promotion
+
+10% goes to founding team
+
+10% will be used to buy back AfroDex which will be 100% burned
+
+10% is airdropped to AfroDex top 100 holders
+
+20% is sent to self drop to pool for our exchange traders to claim by only paying gas fees.
+Every active regular trading wallet for that week claims once.
+Active VIP trading wallets claim double portion.
+
+***
+### How do I get a token listed on AfroDex?
+
+Click the token drop down menu, scroll to the very bottom, click add token. Insert the contract address, ticker, and decimals. That’s it!
+
+There are no fees to list a token on AfroDex.
+
+However to get the red alert status removed, contact team and provide necessary basic information in addition to an donating a small amount of your token which 50% will be kept in our reserve and 50% will be claimed by our community of active traders as selfdrop, where VIP traders claim double portion while regular traders claim once.
+
+***
+### How do I change the default gas price?
+In the account tab at the top click **Gas price** from the drop down menu.
+
+***
+### Do you have an API?
+Yes. You can find more about our API by clicking the **Support** button at the bottom right of the exchange
+
+***
+### What do I do if I need help or have a problem?
+
+AfroDex is a decentralized exchange and you are responsible for your own funds and trades. We can not help you reverse transactions, retrieve tokens etc. If you need help outside of this you can [Join our Telegram Community](t.me/AfroDex) ... The community is always happy to help in any way they can.
+
+***
+### I’m a developer, can I help build on AfroDex?
+Yes! We offer token bounties to developers that develop certain features. Please reach out for more info or write us an e-mail hello@afrodexlabs.com
+
+***
+### GitHub
+Contribute to AfroDex development by creating an account on GitHub. You can also report bugs or request new features on our Github.
