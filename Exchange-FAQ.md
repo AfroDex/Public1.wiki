@@ -126,5 +126,5 @@ AfroDex is a decentralized exchange and you are responsible for your own funds a
 Yes! We offer token bounties to developers that develop certain features. Please reach out for more info or write us an e-mail hello@afrodexlabs.com
 
 ***
-### GitHub
+### [Github](https://github.com/AfroDex/Public1/issues/)
 Contribute to AfroDex development by creating an account on GitHub. You can also report bugs or request new features on our Github.
