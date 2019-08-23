@@ -1,8 +1,9 @@
 ### **Welcome to AfroDex Github Wiki** 
 
-This is a Decentralized ERC-20 Trading Platform! We are the first free ERC-20 token DEX trading platform. If you whitelist your wallet at our inception for as low as $10, it becomes a VIP trading account and you will never pay us any trading fees, yet you will receive ETH rewards and claim double portion of airdrop by just simply paying GAS fees, which is required via Ethereum.
+This is a Decentralized ERC-20 Trading Platform! 
+We are the first free ERC-20 token DEX trading platform. If you whitelist your wallet at our inception for as low as $10, such wallet becomes a VIP trading account and we will never charge any trading fees on it forever, yet the wallet will receive ETH rewards weekly & claim double portion of airdrop by just simply paying GAS fees, which is required via Ethereum.
 
-You also get the liberty to list your projects without contacting the AfroDex team, without also incurring any charge.
+Project owners for the very first time also get the liberty to list their ERC-20 projects without contacting AfroDex team, without also incurring any charge.
 
 ***
 ### **How to Start Trading**
