@@ -1,8 +1,6 @@
 ### What is AfroDex?
 AfroDex is a decentralized exchange running on the Ethereum blockchain built with ❤️ from Africa.
 
-![AfroDex Demo UX/UI](https://drive.google.com/file/d/10SgrA3OV6oDfwEqfS_0JKstAyzrYV2Hg/view?usp=drivesdk)
-
 ***
 
 ### What is a decentralized exchange?
