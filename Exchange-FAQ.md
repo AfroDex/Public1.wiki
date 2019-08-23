@@ -1,6 +1,9 @@
 ### What is AfroDex?
-AfroDex is a decentralized exchange running on the Ethereum blockchain built with ❤️ from Africa.
+AfroDex is a decentralized ERC-20 exchange/Trading Platform running on the Ethereum blockchain built with ❤️ from Africa.
 
+We are the first free ERC-20 token DEX trading platform. If you whitelist your wallet at our inception for as low as $10, such wallet becomes a VIP trading account and we will never charge any trading fees on it forever, yet the wallet will receive ETH rewards weekly & claim double portion of airdrop by just simply paying GAS fees, which is required via Ethereum.
+
+Project owners for the very first time also get the liberty to list their ERC-20 projects without contacting AfroDex team, without also incurring any charge.
 ***
 
 ### What is a decentralized exchange?
@@ -8,7 +11,7 @@ A decentralization exchange is software which operates without a central authori
 
 ***
 
-### Can I trust this exchange?
+### Can I trust this exchange since its from Africa?
 No need to trust us! AfroDex is a smart contract running on the Ethereum blockchain. Even if something were to happen to this website you could still retrieve all your funds directly from the contract.
 
 ***
@@ -22,6 +25,11 @@ There is no sign up process required for AfroDex. If you have an Ethereum wallet
 AfroDex is a decentralized exchange running on the Ethereum blockchain. All transactions are public, but no personal information is ever collected. However anyone who has information about your wallet can see your transactions on Ethereum public blockchain
 
 You can find more about our privacy by clicking the **Privacy** button at the bottom right of the exchange
+
+***
+### How to Start Trading
+
+Use the Deposit form (upper right) to deposit your funds (ETH and tokens) on the exchange. Do not send your tokens directly to the smart contract, or they will be lost and unrecoverable. AfroDex cannot help you with funds incorrectly moved to the Trading smart contract.
 
 ***
 
