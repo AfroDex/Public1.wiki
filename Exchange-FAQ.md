@@ -29,7 +29,7 @@ You can find more about our privacy by clicking the **Privacy** button at the bo
 ***
 ### How to Start Trading
 
-Use the Deposit form (upper right) to deposit your funds (ETH and tokens) on the exchange. Do not send your tokens directly to the smart contract, or they will be lost and unrecoverable. AfroDex cannot help you with funds incorrectly moved to the Trading smart contract.
+Trading starts with making a deposit, Use the Deposit form (upper right) on the **My Balance** tab to deposit your funds (ETH and tokens) on the exchange. Do not send your tokens directly to the smart contract, or they will be lost and unrecoverable. AfroDex cannot help you with funds incorrectly moved to the Trading smart contract. Once your funds are in, you can start trading. More  information on the next FAQ
 
 ***
 
