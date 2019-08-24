@@ -109,7 +109,7 @@ Active VIP trading wallets claim double portion.
 ***
 ### How do I get a token listed on AfroDex?
 
-Click the token drop down menu, scroll to the very bottom, click add token. Insert the contract address, ticker, and decimals. That’s it!
+Click the **Token** drop down menu, search for the token you intend to list and be sure it ia not listed already by any other trader, you can also scroll to the very bottom, click **Add token**. Insert the contract address, ticker, and decimals. That’s it! Simple!! And short!!!
 
 There are no fees to list a token on AfroDex.
 
