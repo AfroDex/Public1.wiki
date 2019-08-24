@@ -121,7 +121,9 @@ In the account tab at the top click **Gas price** from the drop down menu.
 
 ***
 ### Do you have an API?
+
 Yes, we do. Regarding the API, it gives anyone all the functionality of most market API's on our DEX with more coming down the line. Anyone can query orders, trades, deposits and withdrawals. Most of this content is direct to the smart contract so people can query the contract directly to obtain these information, however the API also allows anyone to setup a websocket listener and act on the information as it comes in.
+
 You can find more about our API by clicking the **Support** button at the bottom right of the exchange
 
 ***
