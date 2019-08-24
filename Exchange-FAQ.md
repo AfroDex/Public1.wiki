@@ -76,9 +76,9 @@ Week 10 - $100
 
 This Continues till the 52nd week (1year) which will be - $520
 
-To whitelist an address, go to our exchange, click  for whitelist address, choose which currency you wish to pay with, Fill out the rest of the form and make payment. That’s it!
+To whitelist an address, go to our exchange, on **Accounts** tab, click  on **whitelist address** button, choose which currency you wish to pay with, Fill out the rest of the form and make payment. That’s it!
 
-You can check if an address is whitelisted by clicking the whitelist checker button (please allow up to 24 hours for addresses to reflect on the whitelist checker)
+You can check if an address is whitelisted by clicking the **whitelist checker** button _(please allow up to 24 hours for addresses to reflect on the whitelist checker)_
 
 Whitelisted wallets are regarded as VIP trading accounts... These accounts do not pay any trading fee and they get rewards in ETH for every fee paid subsequently every week plus double portion of airdrop.
 
