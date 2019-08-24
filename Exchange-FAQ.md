@@ -52,7 +52,7 @@ Listing of new tokens is also free.
 
 AfroDex also offers users the ability to pay a one time flat fee amount thereby whitelisting a particular wallet address for life, this excludes the address from paying the platform fee forever. 
 
-The amount of this one time fee increases $10 weekly, and will reach a max of $520 in one (1) year of operations. 
+The amount of this one time fee starts at $10 and increases by $10 weekly, and will reach a high of $520 in one (1) year of operations. 
 
 Week 1 - $10
 
@@ -75,6 +75,7 @@ Week 9 - $90
 Week 10 - $100
 
 This Continues till the 52nd week (1year) which will be - $520
+VIP accounts for the end of year 2 will cost $1040 and so it goes. Difficulty of having a free trading account on AfroDex increases as weeks pass by. We would in future be able to give out VIP trading accounts as gifts to mark or celebrate events or as rewards for contest in future.
 
 To whitelist an address, go to our exchange, on **Accounts** tab, click  on **whitelist address** button, choose which currency you wish to pay with, Fill out the rest of the form and make payment. That’s it!
 
