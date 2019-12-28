@@ -128,7 +128,7 @@ You can find more about our API by clicking the **API page on the footer** at th
 ***
 ### What do I do if I need help or have a problem?
 
-AfroDex is a decentralized exchange and you are responsible for your own funds and trades. We can not help you reverse transactions, retrieve tokens etc. If you need help outside of this you can use the online chat support on the right footer or [Join our Telegram Community](t.me/AfroDex) or via our troll box (gitter.im/AfroDexLabs/community) ... The community is always happy to help in any way they can.
+AfroDex is a decentralized exchange and you are responsible for your own funds and trades. We can not help you reverse transactions, retrieve tokens etc. If you need help outside of this you can use the online chat support on the right footer or [Join our Telegram Community](t.me/AfroDex) or via our [Live Troll Box](gitter.im/AfroDexLabs/community) ... The community is always happy to help in any way they can.
 
 ***
 ### I’m a developer, can I help build on AfroDex?
