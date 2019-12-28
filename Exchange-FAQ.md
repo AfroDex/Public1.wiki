@@ -47,10 +47,10 @@ To cancel an order, go to the **My Trades** tab on the middle right, click the *
 ***
 
 ### What fees does AfroDex charge?
-AfroDex charges a 0.2% taker fee. There is Zero maker fee. There are no other platform fees. Other functions such as depositing, withdrawing, and canceling order required gas to be paid to the Ethereum network. 
+AfroDex charges a 0.3% taker fee. There is Zero maker fee. There are no other platform fees. Other functions such as depositing, withdrawing, and canceling order required gas to be paid to the Ethereum network. 
 Listing of new tokens is also free.
 
-AfroDex also offers users the ability to pay a one time flat fee amount thereby whitelisting a particular wallet address for life, this excludes the address from paying the platform fee forever. 
+AfroDex Version 2 will also offers users the ability to pay a one time flat fee amount thereby whitelisting a particular wallet address for life, this excludes the address from paying the platform fee forever. 
 
 The amount of this one time fee starts at $10 and increases by $10 weekly, and will reach a high of $520 in one (1) year of operations. 
 
@@ -86,7 +86,7 @@ Whitelisted wallets are regarded as VIP trading accounts... These accounts do no
 ***
 ### Where do all fees collected from trading and whitelist fees go?
 
-Every week, All fees received are converted to ETH and distributed as follows:
+Every week, All fees received are converted to distributed as follows:
 
 10% goes to AfroDex Foundation for charity purposes.
 
@@ -98,22 +98,21 @@ Every week, All fees received are converted to ETH and distributed as follows:
 
 10% goes to founding team
 
-10% will be used to buy back AfroDex which will be 100% burned
+10% will be used to buy back AfroDex tokens which will be 100% burned
 
 10% is airdropped to AfroDex top 100 holders
 
-20% is sent to self drop to pool for our exchange traders to claim by only paying gas fees.
-Every active regular trading wallet for that week claims once.
-Active VIP trading wallets claim double portion.
+20% is sent to a pool for our top active exchange traders.
+Every active regular trading wallet for that week is eligible.
 
 ***
-### How do I get a token listed on AfroDex?
+### How do I Trade a token not listed on AfroDex?
 
-Click the **Token** drop down menu, search for the token you intend to list and be sure it ia not listed already by any other trader, you can also scroll to the very bottom, click **Add token**. Insert the contract address, ticker, and decimals. That’s it! Simple!! And short!!!
+Click the **Token** drop down menu, search for the token you intend to list and be sure it is not listed already, you can also scroll to the very bottom, click **Add token**. Insert the contract address, ticker, and decimals. That’s it! Simple!! And short!!!
 
-There are no fees to list a token on AfroDex.
+There are no fees to add a token on AfroDex this way.
 
-However to get the red alert status removed, contact team and provide necessary basic information in addition to an donating a small amount of your token which 50% will be kept in our reserve and 50% will be claimed by our community of active traders as selfdrop, where VIP traders claim double portion while regular traders claim once.
+However to get the red alert status removed, contact team and provide necessary basic information in addition to an donating a small amount ETH + some of your token which 50% will be kept in our reserve and 50% will be claimed by our community of active traders as selfdrop, where VIP traders claim double portion while regular traders claim once.
 
 ***
 ### How do I change the default gas price?
@@ -124,12 +123,12 @@ In the account tab at the top click **Gas price** from the drop down menu.
 
 Yes, we do. Regarding the API, it gives anyone all the functionality of most market API's on our DEX with more coming down the line. Anyone can query orders, trades, deposits and withdrawals. Most of this content is direct to the smart contract so people can query the contract directly to obtain these information, however the API also allows anyone to setup a websocket listener and act on the information as it comes in.
 
-You can find more about our API by clicking the **Support** button at the bottom right of the exchange
+You can find more about our API by clicking the **API page on the footer** at the bottom of the exchange
 
 ***
 ### What do I do if I need help or have a problem?
 
-AfroDex is a decentralized exchange and you are responsible for your own funds and trades. We can not help you reverse transactions, retrieve tokens etc. If you need help outside of this you can [Join our Telegram Community](t.me/AfroDex) ... The community is always happy to help in any way they can.
+AfroDex is a decentralized exchange and you are responsible for your own funds and trades. We can not help you reverse transactions, retrieve tokens etc. If you need help outside of this you can use the online chat support on the right footer or [Join our Telegram Community](t.me/AfroDex) or via our troll box (gitter.im/AfroDexLabs/community) ... The community is always happy to help in any way they can.
 
 ***
 ### I’m a developer, can I help build on AfroDex?
