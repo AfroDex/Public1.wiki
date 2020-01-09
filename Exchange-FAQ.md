@@ -132,7 +132,14 @@ AfroDex is a decentralized exchange and you are responsible for your own funds a
 
 ***
 ### I’m a developer, can I help build on AfroDex?
-Yes! We offer token bounties to developers that develop certain features. Please reach out for more info or write us an e-mail hello@afrodexlabs.com
+**As the saying goes:**
+
+_“If you want to go fast, go alone. If you want to go far, go together.”_
+**_- African Proverb_**
+
+We know that working together as a community is better for everyone. And thus, we encourage everyone in the space to work together to reach our goal of a decentralized world.
+
+And yes! We offer token bounties to developers that develop certain features. Please reach out for more info or write us an e-mail hello@afrodexlabs.com
 
 ***
 ### [Github](https://github.com/AfroDex/Public1/issues/)
